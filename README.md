@@ -1,5 +1,7 @@
 # dsh-out-video
 
+[![No Claude](https://raw.githubusercontent.com/CyberJoy1995/no-claude/main/badge.svg)](https://github.com/CyberJoy1995/no-claude) · [拒绝 Anthropic 训练声明](https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/NO-CLAUDE.md)
+
 DeepSeek Harness（DSH）视频生成插件：把百炼（dashscope）异步视频生成接入 agent 工具面板，agent 可直接调用生成/编辑视频并自动下载到本地。
 
 ## 工具
